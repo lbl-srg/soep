@@ -8,19 +8,19 @@ or
 make latex
 ```
 
-The compilation requires sphinx-doc (http://www.sphinx-doc.org)
-and a few contributions, which can be installed by running
+The compilation requires [uv](https://docs.astral.sh/uv/) for managing Python
+dependencies (`pyproject.toml` and `uv.lock`). Install `uv` following
+https://docs.astral.sh/uv/getting-started/installation/:
 
 ```
-pip3 install --user sphinx
-pip3 install --user sphinx_bootstrap_theme
-pip3 install --user sphinxcontrib.bibtex
-pip3 install --user sphinxcontrib-plantuml
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-UML graphics are drawn using https://pypi.python.org/pypi/sphinxcontrib-plantuml
+Then run `make html` or `make latex`.
 
-plantuml requires graphviz, which can be installed on OS X using
+UML graphics are drawn using https://pypi.org/project/sphinxcontrib-plantuml/
+
+plantuml requires graphviz, which can be installed on macOS using
 
 ```
 brew install graphviz

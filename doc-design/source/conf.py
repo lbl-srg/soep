@@ -36,9 +36,7 @@ plantuml = 'java -jar plantuml.jar'
 plantuml_output_format = 'svg'
 plantuml_latex_output_format = 'pdf'
 
-# 'sphinxcontrib.bibtex' is based on http://sphinxcontrib-bibtex.readthedocs.org/en/latest/quickstart.html
-# which may be installed using
-#   pip install sphinxcontrib-bibtex
+# 'sphinxcontrib.bibtex' is configured in doc-design/pyproject.toml (managed via uv).
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']

@@ -3,8 +3,8 @@
 
 # You can set these variables from the command line.
 SPHINXOPTS    =
-#SPHINXBUILD   = sphinx-build # Python 2
-SPHINXBUILD   = python3 -msphinx # Python 3
+export UV_CACHE_DIR ?= $(HOME)/.cache/uv
+SPHINXBUILD   = UV_PROJECT_ENVIRONMENT="$(UV_CACHE_DIR)/envs/soep-doc-design" uv run --locked --project . --python 3.12 sphinx-build
 PAPER         =
 BUILDDIR      = build
 TMP          := $(shell mktemp -u /tmp/sphinx.XXXXXX)
